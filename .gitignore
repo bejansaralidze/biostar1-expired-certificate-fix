@@ -1,0 +1,8 @@
+*.key
+*.crt
+*.pem
+*.csr
+certs/
+old/
+server-patched/
+*.log
